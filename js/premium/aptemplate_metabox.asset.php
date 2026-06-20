@@ -1,0 +1,1 @@
+<?php return array('dependencies' => array('jquery', 'wp-i18n'), 'version' => '27e942e28688c5abdcdb572e07a2d2a0');
